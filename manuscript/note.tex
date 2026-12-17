@@ -1,0 +1,108 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A proof of Chang and Shrock's eigenvalue conjectures for toroidal Potts strips},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Potts transfer matrix; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A proof of Chang and Shrock's eigenvalue conjectures for toroidal Potts strips}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{5 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove Chang and Shrock's conjectures (arXiv:cond-mat/0506274v1, p.~32, \S V.C, after (5.18) and (5.20)~\cite{cs}) that the degree-$L-1$ Tutte block has eigenvalue $x$ for every toroidal square-lattice width $L\ge 2$ and eigenvalue $x^2$ for every even toroidal honeycomb width. An alternating sum of labelled singleton states gives both eigenvectors. A signed sum over adjacent marked pairs also extends the square-lattice eigenvalue $y$ from widths $3$ and $4$ to every width $L\ge 3$.
+\end{abstract}
+
+\section{The transfer block}
+Chang and Shrock~\cite[\S V.C]{cs} observed the indicated eigenvalues at computed widths and in the corresponding cyclic strips. We use their toroidal join--detach construction~\cite[\S II, (2.34)--(2.35)]{cs}, retaining the transverse bond across the seam. The results concern eigenvalue occurrence in the specified block, not the amplitudes that weight its contributions to the partition function; for the latter see Richard and Jacobsen~\cite{rj}.
+
+Write $L$ for the transverse width, $S=\{0,\ldots,L-1\}$ for the set of sites, and $R=\mathbb Z[q,v]$ for the ring with independent Potts variables $q,v$. Set $d=L-1$. A basis state is a slice partition with $d$ blocks marked by distinct labels $1,\ldots,d$. A marked block is connected to the past boundary. In this degree the allowed states are either all singletons, exactly one of them unmarked, or one cyclically adjacent marked pair with all other sites marked singletons. Indeed the only partition shapes with at least $L-1$ blocks are these two shapes before imposing adjacency. In the pair shape all blocks must be marked, so a pair with a marked site on each side would violate the toroidal noncrossing condition of \cite[\S II, Figs.~2--3 and the discussion following (2.32)]{cs}. Adjacent pairs, including the seam pair, satisfy this condition. The source retains the arrangements of the black circles when constructing the matrix; the marking labels are not identified under permutation. Forgetting the labels counts $L$ singleton states and $L$ pair states for $L\ge 3$, as in (2.26).
+
+Let $M_L$ be the free $R$-module on these states. Use label $0$ for the unmarked singleton. For a cyclic bond $\{i,j\}$, the join $J_{ij}$ leaves an already joined pair unchanged, merges an unmarked site with its marked neighbour (retaining that mark), and gives zero if the two marks differ, which would lower the degree. The detach $D_i$ gives $q$ times the state if site $i$ is unmarked, removes site $i$ from a marked pair to make it an unmarked singleton, and gives zero if site $i$ was a marked singleton, which would again lower the degree. These rules are precisely the source join and detach on this block: a closed unmarked component contributes $q$, and terms that lose a marked block are projected out.
+
+Let $i^+=i+1\pmod L$ and $I$ be the identity on $M_L$. With factors written in increasing order of $i$, the transverse and longitudinal maps and the Potts transfer are
+\begin{equation}\label{eq:transfer}
+ H=\prod_{i=0}^{L-1}(I+vJ_{i,i^+}),\qquad
+ V=\prod_{i=0}^{L-1}(vI+D_i),\qquad T=VH.
+\end{equation}
+These are products of endomorphisms, with the rightmost factor acting first. When $L=2$ both cyclic bonds have the same endpoints, so $H$ contains the same factor twice, as in \cite[\S VI.A, (6.2)]{cs}.
+
+\section{Alternating singleton states}
+\begin{theorem}\label{thm:main}
+For every integer $L\ge 2$, the degree-$L-1$ transfer $T$ has a nonzero eigenvector over $R$ with eigenvalue $v^{L-1}(v+q)$.
+\end{theorem}
+
+\begin{proof}
+Given a permutation $\sigma$ of $S$, let $e_\sigma$ denote the state of singletons in which the label at $i$ is $\sigma(i)$. Put
+\[
+ w=\sum_{\sigma\in\mathfrak S(S)}\operatorname{sgn}(\sigma)e_\sigma,
+\]
+where $\mathfrak S(S)$ is the permutation group of $S$. The coefficient of the identity state is $1$, so $w\ne 0$.
+
+For a cyclic bond $\{i,j\}$, pair the terms indexed by $\sigma$ and $\sigma\circ(i\,j)$, where $(i\,j)$ interchanges the two sites. The signs are opposite. If neither endpoint has label $0$, both joins vanish. Otherwise the joins produce precisely the same marked pair, with the nonzero endpoint label on both sites and all other labels unchanged. Thus $J_{ij}w=0$. This holds for each factor of $H$, including the two occurrences of the width-two bond, and gives $Hw=w$.
+
+On $e_\sigma$, detach at the unique unmarked site multiplies by $q$; detach at each of the other sites vanishes. Each $e_\sigma$ is therefore multiplied by $(v+q)v^{L-1}$ under $V$. Summing with the same signs and using $Hw=w$ gives the result.
+\end{proof}
+
+\begin{corollary}\label{cor:honeycomb}
+For every even $L\ge 2$, the degree-$L-1$ honeycomb join--detach operator has a nonzero eigenvector over $R$ with eigenvalue $v^{2(L-1)}(v+q)^2$.
+\end{corollary}
+\begin{proof}
+Write $H_0$ and $H_1$ for the products of the factors $I+vJ_{i,i^+}$ with $i$ even and odd, respectively. The honeycomb operator is $(VH_1)(VH_0)$ by \cite[\S II, (2.34)--(2.35)]{cs}. Every factor fixes the alternating singleton vector $w$ in either horizontal product; each application of $V$ multiplies it by $v^{L-1}(v+q)$. This gives the square of that scalar. The operator formula includes $L=2$; the source's nondegenerate honeycomb widths start at $L=4$.
+\end{proof}
+
+\section{A second square-lattice eigenvalue}
+\begin{corollary}\label{cor:pair}
+For every $L\ge 3$, the degree-$L-1$ square transfer $T$ has a nonzero eigenvector over $R$ with eigenvalue $v^L(1+v)$.
+\end{corollary}
+\begin{proof}
+For $i\in S$, denote the part of $w$ supported on states with vacancy at $i$ by $w_i$, and put $z_i=J_{i,i^+}w_i$. The join maps these singleton states bijectively to the labelled states with marked pair $\{i,i^+\}$: detaching $i$ inverts it. Detaching $i^+$ instead interchanges the two original labels of the singleton state and reverses its sign in $w$. Thus
+\[
+D_i z_i=w_i,\qquad D_{i^+}z_i=-w_{i^+}.
+\]
+Every other detach on $z_i$ vanishes. So does any term with two detaches: after detaching one end of the pair, the other end is a marked singleton. The vertical product therefore gives
+\[
+ Vz_i=v^L z_i+v^{L-1}(w_i-w_{i^+}).
+\]
+The join at $\{i,i^+\}$ fixes $z_i$ and every other join kills it, since its endpoints carry different marks. At $L\ge 3$ the cyclic bonds have distinct unordered endpoints, so $Hz_i=(1+v)z_i$. The vector $z=\sum_{i\in S}z_i$ is nonzero because the pair supports are disjoint and each $z_i$ has coefficients $\pm1$ on its support. Summing the vertical identities around the cycle cancels all the $w_i$ terms and proves $Tz=v^L(1+v)z$.
+\end{proof}
+
+The square-lattice factors $v^L$ and the honeycomb factor $v^{2L}$ in the Potts--Tutte normalization~\cite[(1.12)--(1.18)]{cs} give $x$, $x^2$ and $y$, respectively: in the rational function field, $(v+q)/v=x$ and $1+v=y$ under $q=(x-1)(y-1)$ and $v=y-1$. The polynomial Potts identities do not require $v$ to be invertible. Theorem~\ref{thm:main} and Corollary~\ref{cor:honeycomb} prove the two conjectures at (5.18) and (5.20). Corollary~\ref{cor:pair} extends (5.19), whose stated scope is $L=3,4$. Width two cannot be added to this extension: at $(q,v)=(2,1)$ the matrix in \cite[(6.2)]{cs} has $\det(T-2I)=-10$, whereas $v^2(1+v)=2$.
+
+\paragraph{Proof coverage.}
+The Lean declaration \texttt{result} in the \href{https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/StatisticalMechanics/Potts/ChangShrockToroidalSquare.lean\#L61}{square module} proves Theorem~\ref{thm:main}, and \texttt{result} in the \href{https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/StatisticalMechanics/Potts/ChangShrockToroidalHoneycomb.lean\#L285}{honeycomb module} proves Corollary~\ref{cor:honeycomb}, for the stated labelled join--detach operators. Corollary~\ref{cor:pair}, the comparison with the source's matrix convention and the conversion to Tutte variables are written arguments. The accompanying finite coefficient checks cover selected widths and the width-two matrix (6.2).
+
+\begin{thebibliography}{9}
+\bibitem{cs} S.-C. Chang and R. Shrock,
+\emph{Transfer matrices for the partition function of the Potts model on lattice strips with toroidal and Klein-bottle boundary conditions},
+Physica A \textbf{364} (2006), 231--262.
+\href{https://doi.org/10.1016/j.physa.2005.08.076}{doi:10.1016/j.physa.2005.08.076}.
+Equation numbers here follow the June 2005 preprint,
+\href{https://arxiv.org/abs/cond-mat/0506274v1}{arXiv:cond-mat/0506274v1}.
+\bibitem{rj} J.-F. Richard and J.~L. Jacobsen,
+\emph{Eigenvalue amplitudes of the Potts model on a torus},
+Nuclear Phys. B \textbf{769} (2007), 256--274.
+\href{https://doi.org/10.1016/j.nuclphysb.2007.01.028}{doi:10.1016/j.nuclphysb.2007.01.028};
+\href{https://arxiv.org/abs/math-ph/0608055v1}{arXiv:math-ph/0608055v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

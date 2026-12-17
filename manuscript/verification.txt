@@ -1,0 +1,14 @@
+Width 2: all 9 matrix entries agree with Chang and Shrock (6.2).
+Width 2: det(T - 2I) = -10 at (q,v) = (2,1).
+Square singleton vector, width 2: 2 signed states; 4 nonzero coefficients agree.
+Honeycomb singleton vector, width 2: 2 signed states; 6 nonzero coefficients agree.
+Square singleton vector, width 3: 6 signed states; 12 nonzero coefficients agree.
+Square pair vector, width 3: 6 signed states; 12 nonzero coefficients agree.
+Square singleton vector, width 4: 24 signed states; 48 nonzero coefficients agree.
+Honeycomb singleton vector, width 4: 24 signed states; 72 nonzero coefficients agree.
+Square pair vector, width 4: 24 signed states; 48 nonzero coefficients agree.
+Square singleton vector, width 5: 120 signed states; 240 nonzero coefficients agree.
+Square pair vector, width 5: 120 signed states; 240 nonzero coefficients agree.
+Square singleton vector, width 6: 720 signed states; 1440 nonzero coefficients agree.
+Honeycomb singleton vector, width 6: 720 signed states; 2160 nonzero coefficients agree.
+Square pair vector, width 6: 720 signed states; 1440 nonzero coefficients agree.

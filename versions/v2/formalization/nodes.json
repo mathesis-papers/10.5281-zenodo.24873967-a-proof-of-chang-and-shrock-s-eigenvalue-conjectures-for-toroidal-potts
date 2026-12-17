@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:changshrock2005square:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "92de86888730265f84e24d28bdb67546c543a966",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/StatisticalMechanics/Potts/ChangShrockToroidalSquare.lean#L61"
+      },
+      "lineage": "collected:changshrock2005square:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "changshrock2005square",
+      "scope": "in_scope",
+      "statement": "For every integer $L\\ge 2$, the degree-$L-1$ transfer $T$ has a nonzero eigenvector over $R$ with eigenvalue $v^{L-1}(v+q)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A proof of Chang and Shrock's eigenvalue conjectures for toroidal Potts strips",
+      "toolchain": null,
+      "version": 2,
+      "work": "changshrock2005square"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:changshrock2005square:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "92de86888730265f84e24d28bdb67546c543a966",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/StatisticalMechanics/Potts/ChangShrockToroidalSquare.lean#L61"
+      },
+      "lineage": "collected:changshrock2005square:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "changshrock2005square",
+      "scope": "in_scope",
+      "statement": "For every even $L\\ge 2$, the degree-$L-1$ honeycomb join--detach operator has a nonzero eigenvector over $R$ with eigenvalue $v^{2(L-1)}(v+q)^2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A proof of Chang and Shrock's eigenvalue conjectures for toroidal Potts strips",
+      "toolchain": null,
+      "version": 2,
+      "work": "changshrock2005square"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:changshrock2005square:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "92de86888730265f84e24d28bdb67546c543a966",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/92de86888730265f84e24d28bdb67546c543a966/D5/S3/StatisticalMechanics/Potts/ChangShrockToroidalSquare.lean#L61"
+      },
+      "lineage": "collected:changshrock2005square:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "changshrock2005square",
+      "scope": "in_scope",
+      "statement": "For every $L\\ge 3$, the degree-$L-1$ square transfer $T$ has a nonzero eigenvector over $R$ with eigenvalue $v^L(1+v)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A proof of Chang and Shrock's eigenvalue conjectures for toroidal Potts strips",
+      "toolchain": null,
+      "version": 2,
+      "work": "changshrock2005square"
+    }
+  ]
+}
