@@ -5,13 +5,15 @@
 We prove Chang and Shrock's conjectures (arXiv:cond-mat/0506274v1, p. 32, § V.C, after (5.18) and (5.20)) that the degree-(L−1) Tutte block has eigenvalue x for every toroidal square-lattice width L≥2 and eigenvalue x² for every even toroidal honeycomb width. An alternating sum of labelled singleton states gives both eigenvectors. A signed sum over adjacent marked pairs also extends the square-lattice eigenvalue y from widths 3 and 4 to every width L≥3.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24873968](https://doi.org/10.5281/zenodo.24873968)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24873967](https://doi.org/10.5281/zenodo.24873967)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [changshrock2005square](https://mathesis-omega-research.apps.chrono-ai.fun/papers/changshrock2005square?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A proof of Chang and Shrock's eigenvalue conjectures for toroidal Potts strips. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/changshrock2005square?version=2
+Haobo Ma, Wenlin Zhang (2026). A proof of Chang and Shrock's eigenvalue conjectures for toroidal Potts strips. Mathesis, version 2. https://doi.org/10.5281/zenodo.24873968
 
 ## Statement progress
 
